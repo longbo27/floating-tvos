@@ -1,0 +1,251 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		000000000000000000000001 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvsimulator appletvos";
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				SWIFT_VERSION = 5.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000002 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvsimulator appletvos";
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				SWIFT_VERSION = 5.0;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000003 /* Project configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000001 /* Project Debug */, 000000000000000000000002 /* Project Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000008 /* Project */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1620; };
+			buildConfigurationList = 000000000000000000000003 /* Project configuration list */;
+			developmentRegion = "zh-Hans";
+			knownRegions = ("zh-Hans", en, Base,);
+			mainGroup = 000000000000000000000004 /* Files */;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 000000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000006 /* Floating */, 000000000000000000000007 /* FloatingUITests */, );
+		};
+		000000000000000000000004 /* Files */ = {
+			isa = PBXGroup;
+			children = (000000000000000000000009 /* App */, 00000000000000000000000A /* Core */, 00000000000000000000000B /* UITests */, 000000000000000000000005 /* Products */, );
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (00000000000000000000000C /* Floating.app */, 00000000000000000000000D /* FloatingUITests.xctest */, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C /* Floating.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Floating.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000E /* Floating Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000F /* Floating Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000010 /* Floating Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000011 /* Floating Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.longbo.Floating;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_CFBundleDisplayName = "浮映";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			};
+			name = Debug;
+		};
+		000000000000000000000012 /* Floating Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.longbo.Floating;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_KEY_CFBundleDisplayName = "浮映";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000013 /* Floating configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000011 /* Floating Debug */, 000000000000000000000012 /* Floating Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000006 /* Floating */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000013 /* Floating configuration list */;
+			buildPhases = (00000000000000000000000E /* Floating Sources */, 00000000000000000000000F /* Floating Frameworks */, 000000000000000000000010 /* Floating Resources */, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (000000000000000000000009 /* App */, 00000000000000000000000A /* Core */, );
+			name = Floating;
+			productName = Floating;
+			productReference = 00000000000000000000000C /* Floating.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000000D /* FloatingUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FloatingUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000014 /* FloatingUITests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000015 /* FloatingUITests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000016 /* FloatingUITests Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000017 /* FloatingUITests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.longbo.FloatingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = Floating;
+			};
+			name = Debug;
+		};
+		000000000000000000000018 /* FloatingUITests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.longbo.FloatingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = Floating;
+			};
+			name = Release;
+		};
+		000000000000000000000019 /* FloatingUITests configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000017 /* FloatingUITests Debug */, 000000000000000000000018 /* FloatingUITests Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000007 /* FloatingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000019 /* FloatingUITests configuration list */;
+			buildPhases = (000000000000000000000014 /* FloatingUITests Sources */, 000000000000000000000015 /* FloatingUITests Frameworks */, 000000000000000000000016 /* FloatingUITests Resources */, );
+			buildRules = ();
+			dependencies = (00000000000000000000001A /* Test host */, );
+			fileSystemSynchronizedGroups = (00000000000000000000000B /* UITests */, );
+			name = FloatingUITests;
+			productName = FloatingUITests;
+			productReference = 00000000000000000000000D /* FloatingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		00000000000000000000001A /* Test host */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000006 /* Floating */;
+			targetProxy = 00000000000000000000001B /* Host proxy */;
+		};
+		00000000000000000000001B /* Host proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000008 /* Project */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000006;
+			remoteInfo = Floating;
+		};
+	};
+	rootObject = 000000000000000000000008 /* Project */;
+}
